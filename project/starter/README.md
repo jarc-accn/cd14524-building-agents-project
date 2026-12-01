@@ -77,7 +77,7 @@ project/
 ## Testing Your Implementation
 
 After completing both parts, test your agent with questions like:
-- "When was Pokémon Gold and Silver released?"
+- "When was Pokemon Gold and Silver released?"
 - "Which one was the first 3D platformer Mario game?"
 - "Was Mortal Kombat X released for PlayStation 5?"
 
